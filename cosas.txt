@@ -1,0 +1,17 @@
+//crear una base de datos ----
+conexion con el cliente (bd) 
+    //url db
+    //key
+tener datos en la base
+listar en nuestra pagina 
+hook para recibir e insertar
+
+
+crear la funcion de insertar 
+crear el componente visual 
+unir todo en el app tsx
+
+
+crear la funcioin de actualizar id nombre y telefono 
+app tsx es estado inicial de datoEditar
+agregar lo necesario para los componentes visuales
